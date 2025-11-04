@@ -1,0 +1,16 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "640f20e4-ea3a-43aa-b659-26f5eba7b41f": {
+      "ProjectGuid": "640f20e4-ea3a-43aa-b659-26f5eba7b41f",
+      "DisplayName": "PR7.2.rec",
+      "ColorIndex": 0
+    },
+    "985ac32d-e7cb-427f-962d-2c16ee8d9951": {
+      "ProjectGuid": "985ac32d-e7cb-427f-962d-2c16ee8d9951",
+      "DisplayName": "UnitTest7.2.rec",
+      "ColorIndex": 1
+    }
+  },
+  "NextColorIndex": 2
+}
